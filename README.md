@@ -3,7 +3,9 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://MM-SFD.github.io)
 [![Dataset](https://img.shields.io/badge/Dataset-Google_Drive-green)](https://drive.google.com/drive/folders/1BUIbhNLgEfImNf2yBd8PRDaqkjqC9OgG) 
 
-This repository contains the **Multimodal Dataset for Short-Form Dramas (MM-SFD)**, introduced in our ACM MM 2026 paper: *"Towards Narrative-Aware Recommendation: A Multimodal Dataset for Short-Form Dramas"*. 
+This repository contains the **Multimodal Dataset for Short-Form Dramas (MM-SFD)**, introduced in our paper: 
+
+*"Towards Narrative-Aware Recommendation: A Multimodal Dataset for Short-Form Dramas"*. 
 
 Recent recommender systems are largely built upon user interaction data, focusing on personalized preference modeling over independent items. However, such paradigms are not well-suited for short-form dramas, where the goal is to seamlessly continue narrative-driven content rather than optimize for user-specific choices. This calls for a shift from user-centric recommendation to narrative-aware content continuation, enabling users to be directly presented with the next coherent episode without manual search. To support this emerging direction, we provide a user-agnostic dataset that explicitly models storyline transitions rather than relying on conventional user interaction logs.
 
